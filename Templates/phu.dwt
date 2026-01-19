@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quang Phú Store</title>
+
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="../css/layout.css">
+	<script type="text/javascript" src="../scripts/bootstrap.js"></script>
+    <script src="../scripts/jQuery.js"></script>
+    <script src="../scripts/scirpt.js"></script>                             
+</head>
+
+<body>
+
+<header>
+    <h2>Quang Phú </h2>
+</header>
+<!-- TemplateBeginEditable name="EditRegion1" -->
+<div id="gNAV">
+  <ul>
+         <li><a href="../trangchu.html">Trang Chủ</a></li>
+          <li><a href="../sanpham.html">Sản Phẩm</a></li>
+         <li><a href="#">Liên Hệ</a></li>
+     
+  </ul>
+</div>
+  </div>
+</nav>
+<div class="container">
+  <aside class="sidebar">
+    <div class="menu-title">Sản phẩm</div>
+    <div class="submenu"> <a href="#">USB-DKV01</a> <br>
+      <a href="#">Bàn Phím FPT</a><br>
+      <a href="#">Màn Hình ViewSonic</a><br>
+      <a href="#">Bàn Phím KeyChron</a><br>
+      <a href="#">Màn Hình EIZO</a> </div>
+    <div class="menu-title">Dịch vụ</div>
+    <div class="submenu"> <a href="#">Hỗ Trợ Khách Hàng</a><br>
+      <a href="#">Nhắn Tin Hỗ Trợ Trực Tiếp</a> </div>
+  </aside>
+  <main class="content">
+    <h3>1. Tiểu Sử</h3>
+    <button id="toggleBtn">Xem thêm</button>
+    <div id="box">
+      <ul>
+        <li>Các linh kiện liên quan đến công nghệ máy tính</li>
+        <li>Linh kiện nội địa chính hãng</li>
+        <li>Hoàn trả nếu sản phẩm không phải chính hãng</li>
+        <li>Giá gốc chính hãng không thay đổi</li>
+      </ul>
+    </div>
+    <h3>2. Chuyển nội dung bằng Tab</h3>
+    <div class="tabs">
+      <div class="tab-buttons">
+        <button data-tab="tab1">Giới thiệu</button>
+        <button data-tab="tab2">Hình ảnh</button>
+        <button data-tab="tab3">Thông Tin Liên hệ</button>
+      </div>
+      <div id="tab1" class="tab-content active">
+        <h3>Quang Phú Store</h3>
+        <p>Chuyên Các Sản Phẩm Linh Kiện Chính Hãng Về Máy Tính</p>
+        <img src="IMAGES/logo.jpeg"> </div>
+      <div id="tab2" class="tab-content">
+        <h3>Danh sách ảnh</h3>
+        <div class="w3-flex" style="gap:50px">
+          <div><img src="IMAGES/usb.jpeg"></div>
+          <div><img src="IMAGES/chuot.jpeg"></div>
+          <div><img src="IMAGES/banphim1.jpeg" width="250" height="180"></div>
+          <div><img src="IMAGES/banhim2.jpeg" width="300" height="180"></div>
+          <div><img src="IMAGES/manhinh.jpeg" width="250"></div>
+        </div>
+      </div>
+      <div id="tab3" class="tab-content">
+        <p>Hotline:0784123421</p>
+        <p>Email:quangphunguyen11@gmail.com</p>
+        <p>Facebook:Quang Phu</p>
+      </div>
+    </div>
+  </main>
+</div>
+<!-- TemplateEndEditable -->
+</body>
+</html>
